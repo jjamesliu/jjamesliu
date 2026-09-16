@@ -1,5 +1,5 @@
 # Hi, I'm James 👋 
-im a third year undergrad @ UCLA studying math and computer science. i specialize in full-stack development and cloud infrastructure. previously built SwiftyMail and worked on distributed systems powering geospatial data systems @ General Atomics.
+i'm a third year undergrad @ UCLA studying math and computer science. i specialize in full-stack development and cloud infrastructure. in my free time, i enjoy building apps that solve real problems—some of which i've deployed and can be found in my portfolio. previously, i built SwiftyMail and worked on distributed systems powering geospatial data @ General Atomics.
 <br/>
 <br/>
 - portfolio - [jameszhiliu.com](https://jameszhiliu.com)
