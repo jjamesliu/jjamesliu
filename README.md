@@ -4,15 +4,6 @@ check out some of my deployed apps @ [jameszhiliu.com](https://jameszhiliu.com)
 <br/>
 - linkedin - [https://linkedin.com/in/jameszhiliu](https://linkedin.com/in/jameszhiliu)
 - contact me - [liujameszhi@gmail.com](mailto:liujameszhi@gmail.com)
-<br/>
-
-
-
-
-
-
-
-
 <!--
 **jjamesliu/jjamesliu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
