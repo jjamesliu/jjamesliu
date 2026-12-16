@@ -1,13 +1,10 @@
-# Hi, I'm James 👋 
-i'm a third-year undergrad @ UCLA studying math and computer science. i'm particularly interested in backend engineering, distributed systems, and cloud infrastructure.
-in my free time, i enjoy exploring new technologies and building applications that solve real-world problems, some of which i've deployed and can be found in my portfolio.
+# Hi, I'm James 👋
+i'm a third-year undergrad @ UCLA studying math and computer science. i'm particularly interested in backend engineering, distributed systems and AI infrastructure.
+check out some of my deployed apps @ [jameszhiliu.com](https://jameszhiliu.com)
 <br/>
-<br/>
-- portfolio - [jameszhiliu.com](https://jameszhiliu.com)
 - linkedin - [https://linkedin.com/in/jameszhiliu](https://linkedin.com/in/jameszhiliu)
 - contact me - [liujameszhi@gmail.com](mailto:liujameszhi@gmail.com)
 <br/>
-always looking to connect with others so don’t hesitate to reach out!
 
 
 
